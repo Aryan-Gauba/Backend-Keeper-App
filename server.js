@@ -40,7 +40,7 @@ app.use(express.json());
 
 // Database Connection for Neon
 const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
+  connectionString: process.env.POSTGRES_URL,
   ssl: {
     rejectUnauthorized: false // Required for some hosted PG providers like Neon/Render
   }
